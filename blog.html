@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>وبلاگ یزدان | مقالات برنامه‌نویسی، یادگیری و توسعه وب</title>
+
+    <meta
+      name="description"
+      content="وبلاگ شخصی یزدان؛ جایی برای نوشته‌ها، تجربه‌ها و مقاله‌های مرتبط با برنامه‌نویسی، توسعه وب، یادگیری HTML، CSS، JavaScript و مسیر رشد یک دانش‌آموز علاقه‌مند به کدنویسی."
+    />
+    <meta
+      name="keywords"
+      content="وبلاگ برنامه نویسی, یزدان, آموزش HTML, آموزش CSS, آموزش JavaScript, توسعه وب, وبلاگ شخصی, دانش آموز برنامه نویس"
+    />
+    <meta name="author" content="Yazdan" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="fa" />
+
+    <meta
+      property="og:title"
+      content="وبلاگ یزدان | مقالات برنامه‌نویسی و توسعه وب"
+    />
+    <meta
+      property="og:description"
+      content="نوشته‌ها و تجربه‌های یزدان درباره برنامه‌نویسی، توسعه وب، یادگیری عملی و مسیر رشد در دنیای کدنویسی."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fa_IR" />
+
+    <link rel="canonical" href="./blog.html" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./color&font.css" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svgindex
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <a class="logo-link" href="./index.html">
+        <img class="logo" src="./logo.svg" alt="لوگوی سایت یزدان" />
+      </a>
+
+      <nav class="navbar" aria-label="منوی اصلی سایت">
+        <ul class="list">
+          <li class="li-list">
+            <a class="list-item" href="./index.html">
+              <i class="fas fa-home"></i>
+              خانه
+            </a>
+          </li>
+          <li class="li-list">
+            <a class="list-item" href="./skills-page/skills.html">
+              <i class="fas fa-bolt"></i>
+              مهارت ها
+            </a>
+          </li>
+          <li class="li-list">
+            <a class="list-item" href="./project-page/project.html">
+              <i class="fas fa-laptop-code"></i>
+              پروژه ها
+            </a>
+          </li>
+          <li class="li-list">
+            <a class="list-item" href="./contact-page/contact.html">
+              <i class="fas fa-phone"></i>
+              تماس با ما
+            </a>
+          </li>
+          <li class="li-list">
+            <a class="list-item active" href="./blog.html">
+              <i class="fab fa-blogger-b"></i>
+              وبلاگ
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="button" id="theme-toggle" aria-label="تغییر حالت نمایش">
+        <i class="fas fa-moon"></i>
+      </button>
+    </header>
+
+    <!-- Main -->
+    <main id="main">
+      <!-- Blog Hero -->
+      <section id="blog-hero" class="fade-up">
+        <section class="blog-hero-text">
+          <span class="blog-badge">وبلاگ شخصی یزدان</span>
+          <h1 class="rgb-text">
+            <span id="blog-typing"></span>
+          </h1>
+          <p class="para">
+            این بخش، فضای نوشتن من است؛ جایی برای ثبت تجربه‌ها، چیزهایی که در
+            مسیر برنامه‌نویسی یاد می‌گیرم، اشتباه‌هایی که از آن‌ها درس می‌گیرم و
+            نکته‌هایی که فکر می‌کنم می‌توانند برای بقیه هم مفید باشند. اینجا
+            قرار نیست با عنوان‌های عجیب و غریب وانمود کنیم همه‌چیز را می‌دانیم؛
+            قرار است صادقانه درباره یادگیری، توسعه وب، کدنویسی و مسیر رشد حرف
+            بزنیم.
+          </p>
+        </section>
+
+        <div class="solid"></div>
+
+        <section class="blog-hero-side fade-in">
+          <div class="blog-side-icon">
+            <i class="fas fa-pen-nib"></i>
+          </div>
+          <h2>درباره نوشته‌های این وبلاگ</h2>
+          <p class="para">
+            مقاله‌های این صفحه بیشتر بر پایه تجربه‌های واقعی، یادگیری عملی و
+            نگاه شخصی من به دنیای برنامه‌نویسی نوشته می‌شوند. یعنی بله، احتمالاً
+            اینجا از آن متن‌های خشک و بی‌روحی که فقط برای پر کردن صفحه نوشته
+            شده‌اند، کمتر پیدا می‌شود. به‌جایش سعی کرده‌ام محتواها کاربردی،
+            خوانا و مفید باشند.
+          </p>
+        </section>
+      </section>
+
+      <!-- Featured Post -->
+      <section id="featured-post" class="fade-up">
+        <div class="featured-label">مقاله ویژه</div>
+
+        <div class="featured-content">
+          <div class="featured-text">
+            <h2 class="featured-title">
+              چرا یادگیری برنامه‌نویسی فقط با دیدن آموزش کافی نیست؟
+            </h2>
+            <p class="para">
+              یکی از رایج‌ترین اشتباه‌هایی که خیلی از افراد در شروع مسیر
+              برنامه‌نویسی انجام می‌دهند این است که تصور می‌کنند با دیدن چند
+              ویدیو یا خواندن چند مقاله، یادگیری کامل می‌شود. واقعیت این است که
+              برنامه‌نویسی بیشتر از آن‌که دانستن باشد، «ساختن» است. تا زمانی که
+              خودت کد نزنی، باگ نبینی، گیر نکنی و راه‌حل پیدا نکنی، بخش مهمی از
+              یادگیری اتفاق نمی‌افتد. در این مقاله درباره همین تفاوت مهم بین
+              «مصرف محتوا» و «یادگیری واقعی» صحبت می‌کنم.
+            </p>
+
+            <div class="featured-meta">
+              <span><i class="fas fa-calendar-alt"></i> انتشار: به‌زودی</span>
+              <span><i class="fas fa-clock"></i> زمان مطالعه: 5 دقیقه</span>
+              <span><i class="fas fa-folder-open"></i> دسته‌بندی: یادگیری</span>
+            </div>
+
+            <a href="#" class="blog-read-btn">
+              <i class="fas fa-book-open"></i>
+              مطالعه مقاله
+            </a>
+          </div>
+
+          <div class="featured-visual">
+            <div class="featured-visual-box">
+              <i class="fas fa-code"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Categories -->
+      <section id="blog-categories" class="fade-up">
+        <h2 class="rgb-text">دسته‌بندی نوشته‌ها</h2>
+        <p class="para">
+          برای اینکه پیدا کردن مطالب راحت‌تر باشد، نوشته‌های وبلاگ در چند موضوع
+          اصلی دسته‌بندی می‌شوند. اینطوری هر کسی دقیق‌تر می‌تواند سراغ چیزی برود
+          که واقعاً به دردش می‌خورد؛ چون زمان همه مهم است و کسی حوصله ندارد وسط
+          یک مقاله آموزشی، ناگهان وارد فلسفه وجودی دکمه‌ها شود.
+        </p>
+
+        <div class="rgb-span"></div>
+
+        <div class="blog-category-grid">
+          <article class="blog-category-card fade-up">
+            <div class="blog-category-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>توسعه وب</h3>
+            <p class="para">
+              مقاله‌هایی درباره ساخت صفحات وب، اصول طراحی رابط کاربری، تجربه
+              کاربری و نکته‌های فنی مرتبط با فرانت‌اند.
+            </p>
+          </article>
+
+          <article class="blog-category-card fade-up">
+            <div class="blog-category-icon">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <h3>یادگیری و رشد</h3>
+            <p class="para">
+              تجربه‌های شخصی، روش‌های بهتر یادگیری، مدیریت مسیر آموزشی و
+              اشتباه‌های رایج در شروع برنامه‌نویسی.
+            </p>
+          </article>
+
+          <article class="blog-category-card fade-up">
+            <div class="blog-category-icon">
+              <i class="fab fa-js"></i>
+            </div>
+            <h3>JavaScript و منطق کد</h3>
+            <p class="para">
+              نوشته‌هایی درباره مفاهیم پایه و میانی جاوااسکریپت، تعامل با DOM و
+              ساخت رفتارهای داینامیک در وب.
+            </p>
+          </article>
+
+          <article class="blog-category-card fade-up">
+            <div class="blog-category-icon">
+              <i class="fas fa-terminal"></i>
+            </div>
+            <h3>تجربه‌های واقعی</h3>
+            <p class="para">
+              پشت‌صحنه پروژه‌ها، باگ‌ها، چالش‌ها و چیزهایی که معمولاً در
+              آموزش‌ها کمتر درباره‌شان حرف زده می‌شود.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Blog Posts -->
+      <section id="blog-posts" class="fade-up">
+        <h2 class="rgb-text">آخرین نوشته‌ها</h2>
+        <p class="para">
+          در ادامه چند نمونه از نوشته‌های وبلاگ را می‌بینی. فعلاً این‌ها به صورت
+          نمونه و نمایشی قرار گرفته‌اند و بعداً می‌توانی هر کدام را به مقاله
+          واقعی، صفحه جداگانه یا سیستم بلاگ کامل تبدیل کنی.
+        </p>
+
+        <div class="rgb-span"></div>
+
+        <div class="blog-grid">
+          <article class="blog-card fade-up">
+            <div class="blog-card-top">
+              <span class="blog-mini-badge">HTML & CSS</span>
+              <span class="blog-date">جدید</span>
+            </div>
+            <h3>چطور یک صفحه وب تمیز و حرفه‌ای طراحی کنیم؟</h3>
+            <p class="para">
+              در این نوشته درباره اصولی صحبت می‌کنم که باعث می‌شوند حتی یک صفحه
+              ساده هم حرفه‌ای، منظم و قابل اعتماد به نظر برسد.
+            </p>
+            <a href="#" class="blog-link">
+              ادامه مطلب
+              <i class="fas fa-arrow-left"></i>
+            </a>
+          </article>
+
+          <article class="blog-card fade-up">
+            <div class="blog-card-top">
+              <span class="blog-mini-badge">یادگیری</span>
+              <span class="blog-date">به‌زودی</span>
+            </div>
+            <h3>چرا پروژه زدن از حفظ کردن بهتر جواب می‌دهد؟</h3>
+            <p class="para">
+              اگر مدت‌هاست آموزش می‌بینی ولی هنوز احساس پیشرفت واقعی نداری،
+              احتمالاً وقت آن رسیده که روش یادگیری‌ات را عوض کنی.
+            </p>
+            <a href="#" class="blog-link">
+              ادامه مطلب
+              <i class="fas fa-arrow-left"></i>
+            </a>
+          </article>
+
+          <article class="blog-card fade-up">
+            <div class="blog-card-top">
+              <span class="blog-mini-badge">JavaScript</span>
+              <span class="blog-date">به‌زودی</span>
+            </div>
+            <h3>اولین برخورد واقعی با DOM و ماجراهایش</h3>
+            <p class="para">
+              وقتی تازه وارد دنیای جاوااسکریپت می‌شوی، DOM هم می‌تواند جذاب باشد
+              و هم کمی اعصاب‌خردکن؛ دقیقاً مثل باگی که فقط وقتی خسته‌ای ظاهر
+              می‌شود.
+            </p>
+            <a href="#" class="blog-link">
+              ادامه مطلب
+              <i class="fas fa-arrow-left"></i>
+            </a>
+          </article>
+
+          <article class="blog-card fade-up">
+            <div class="blog-card-top">
+              <span class="blog-mini-badge">تجربه شخصی</span>
+              <span class="blog-date">به‌زودی</span>
+            </div>
+            <h3>چطور بین درس مدرسه و برنامه‌نویسی تعادل ایجاد کنم؟</h3>
+            <p class="para">
+              این یکی از مهم‌ترین چالش‌هایی است که برای منِ دانش‌آموز واقعی بوده
+              و احتمالاً برای خیلی‌های دیگر هم هست. اینجا درباره تجربه‌ام
+              می‌نویسم.
+            </p>
+            <a href="#" class="blog-link">
+              ادامه مطلب
+              <i class="fas fa-arrow-left"></i>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Back To Top -->
+    <button id="backToTop" aria-label="بازگشت به بالا">
+      <i class="fas fa-angles-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="footer-content">
+        <p>طراحی و توسعه توسط یزدان | تمامی حقوق محفوظ است ©</p>
+        <div class="social-links">
+          <a href="#" aria-label="گیت‌هاب"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="تلگرام"><i class="fab fa-telegram"></i></a>
+          <a href="#" aria-label="لینکدین"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "وبلاگ یزدان",
+        "description": "وبلاگ شخصی یزدان درباره برنامه‌نویسی، توسعه وب، یادگیری و تجربه‌های واقعی در مسیر کدنویسی.",
+        "inLanguage": "fa-IR",
+        "author": {
+          "@type": "Person",
+          "name": "Yazdan"
+        }
+      }
+    </script>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

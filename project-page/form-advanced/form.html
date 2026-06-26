@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./form.css" />
+    <title>Register page</title>
+  </head>
+  <body>
+    <div id="form-container">
+      <form action="#">
+        <!-- Title  -->
+        <h2 class="form-title">ثبت نام</h2>
+
+        <!-- Name Input -->
+        <label class="form-labels" for="name">نام خود را وارد نمایید:</label>
+        <input
+          type="text"
+          id="name"
+          class="input-box"
+          name="fullname"
+          maxlength="30"
+          placeholder="یزدان اسفندیاری"
+          autocomplete
+          required
+        />
+
+        <!-- Email Input -->
+        <label class="form-labels" for="emali">ایمیل خود را وارد نمایید:</label>
+        <input
+          type="email"
+          id="email"
+          class="input-box"
+          name="email"
+          placeholder="you@gmail.com"
+          maxlength="40"
+          required
+        />
+
+        <!-- Password Input -->
+        <label class="form-labels" for="pass"
+          >رمز عبور خود را وارد نمایید:</label
+        >
+        <input
+          type="password"
+          id="pass"
+          class="input-box"
+          name="password"
+          placeholder="رمز خود را وارد کنید"
+          maxlength="18"
+          required
+        />
+
+        <!-- Comment area -->
+        <label class="form-labels" for="bio">بیوگرافی کوتاه:</label>
+        <textarea
+          name="bio"
+          id="bio"
+          class="input-box area-box"
+          rows="3"
+          placeholder="کمی درباره خودتان برای ما بگویید..."
+          maxlength="400"
+        ></textarea>
+
+        <!-- Select Sity -->
+        <label class="form-labels" for="select">شهر خود را انتخواب کن:</label>
+        <select name="select" id="select" class="input-box area-box" required>
+          <option value="" selected disabled>
+            شهر مورد نظر را انتخواب کنید
+          </option>
+          <option value="sity">اصفهان</option>
+          <option value="sity">تهران</option>
+          <option value="sity">تبریز</option>
+          <option value="sity">خرم آباد</option>
+          <option value="sity">ازنا</option>
+          <option value="sity">درود</option>
+          <option value="sity">اهواز</option>
+          <option value="sity">آبادان</option>
+          <option value="sity">مشهد</option>
+        </select>
+
+        <!-- Gender input -->
+        <label class="form-labels">جنسیت:</label>
+        <div class="radio-container">
+          <!-- Mela -->
+
+          <label class="form-labels"
+            ><input type="radio" name="gender" value="male" required />زن</label
+          >
+
+          <!-- Femela -->
+
+          <label class="form-labels"
+            ><input
+              type="radio"
+              name="gender"
+              value="female"
+              required
+            />مرد</label
+          >
+
+          <!-- Other -->
+
+          <label class="form-labels"
+            ><input
+              type="radio"
+              name="gender"
+              value="other"
+              required
+            />ترجیه میدهم نگویم</label
+          >
+        </div>
+        <!-- Button -->
+        <!-- From Uiverse.io by abrahamcalsin -->
+        <button>
+          <span>BUTTON</span>
+        </button>
+      </form>
+    </div>
+  </body>
+</html>

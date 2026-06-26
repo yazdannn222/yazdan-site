@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  direction: rtl;
+}
+
+body {
+  font-family: vazir;
+  background: #0000b1;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: vazir;
+  font-size: 16px;
+}
+
+/********** Form Container Styles Started **********/
+#form-container {
+  background: #f6f6f6;
+  width: 500px;
+  margin: 30px auto;
+  padding: 28px 30px;
+  border-radius: 11px;
+  box-shadow: 0 15px 30px #00002e;
+}
+
+/* Title Styles */
+#form-container .form-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Labels Styles */
+#form-container label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+/***** Input Styles *****/
+#form-container .input-box {
+  width: 100%;
+  padding: 10px;
+  border-radius: 9px;
+  border: 1px solid #9e9e9e;
+  outline: none;
+  margin-bottom: 10px;
+}
+/* Focus Input */
+#form-container .input-box:focus {
+  border: 1px solid #0000b1;
+  box-shadow: 0 2px 8px #0000b1;
+}
+
+/* Edeit Textarea */
+#form-container .area-box {
+  resize: none;
+}
+
+/* Color of Placeholder */
+#form-container .input-box::placeholder {
+  color: #777777;
+}
+
+/* Edeit Gender radio */
+#form-container .radio-container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 21px;
+}
+
+/***** Button Styles *****/
+/* From Uiverse.io by abrahamcalsin */ 
+button {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  border-radius: 11px;
+  background: #0000b1;
+  font-family: "Montserrat", sans-serif;
+  box-shadow: 0px 6px 24px 0px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  cursor: pointer;
+  border: none;
+
+}
+
+button:after {
+  content: " ";
+  width: 0%;
+  height: 100%;
+  background: #00002e;
+  position: absolute;
+  transition: all 0.4s ease-in-out;
+  right: 0;
+}
+
+button:hover::after {
+  right: auto;
+  left: 0;
+  width: 100%;
+}
+
+button span {
+  text-align: center;
+  text-decoration: none;
+  width: 100%;
+  padding: 18px 25px;
+  color: #fff;
+  font-size: 1.125em;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  z-index: 20;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover span {
+  color: #f6f6f6;
+  animation: scaleUp 0.3s ease-in-out;
+}
+
+@keyframes scaleUp {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(0.95);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
